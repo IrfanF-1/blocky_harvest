@@ -1,9 +1,0 @@
-- have the option to delete crops by right-clicking. the player should be automatically in the plant/harvest mode unless they click on water/torch/bone meal options on a right side menu
-- have icons for the different seeds 
-- minecraft icons for water, torch, and bone meal. do not put them as main options but place them on a right side menu in the garden frame 
-- have bone meal upgrades to instantly grow a crop, grow an area of crops, skeleton farm to generate bone meal periodically and unlock a rare chance to grow an emerald crop that is worth 1000 emeralds of which the chances can increase with upgrades 
-- combine the farm and market ui 
-- put the harvest all and sell all buttons in the combined farm and market ui
-- iron golem are staying still and shooting long range whereas they should be battling the foes with hand-to-hand combat. for villagers upgrade, theres no visible way for the player to know that the feature works. have villagers walking around the farm
-- place armory under upgrades but have a separate tab within that section
-- have an upgrade to increase max hp and protection enchantment on armor
